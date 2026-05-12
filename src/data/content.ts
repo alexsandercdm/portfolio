@@ -13,7 +13,7 @@ export const content = {
     seo: {
       title: "Alexsander Moura | Software Engineer",
       description:
-        "Alexsander Moura is a backend software engineer focused on architecture, reliability, cloud infrastructure and real-world delivery.",
+        "Alexsander Moura is a software engineer focused on architecture, reliability, cloud infrastructure and real-world delivery.",
     },
     socialLabels: {
       linkedin: "LinkedIn",
@@ -22,11 +22,11 @@ export const content = {
     },
     hero: {
       name: profile.name,
-      title: "Backend Software Engineer",
+      title: "Software Engineer",
       positioning: "Architecture, Reliability & Cloud Infrastructure",
       headline: "I build reliable backend systems for real-world business problems.",
       subheadline:
-        "Backend Software Engineer focused on architecture, reliability and cloud infrastructure. I help teams design, evolve and stabilize backend systems with maintainability, performance and operational confidence.",
+        "Software Engineer focused on architecture, reliability and cloud infrastructure. I help teams design, evolve and stabilize backend systems with maintainability, performance and operational confidence.",
       ctas: {
         caseStudies: "View Technical Case Studies",
         resume: "Download Resume",
@@ -429,15 +429,15 @@ export const content = {
       },
     },
     footer: {
-      text: "Alexsander Moura - Backend Software Engineer",
+      text: "Alexsander Moura - Software Engineer",
     },
   },
   pt: {
     profile,
     seo: {
-      title: "Alexsander Moura | Backend Software Engineer",
+      title: "Alexsander Moura | Software Engineer",
       description:
-        "Alexsander Moura é um engenheiro de software backend focado em arquitetura, confiabilidade, infraestrutura cloud e entrega em sistemas reais.",
+        "Alexsander Moura é um engenheiro de software focado em arquitetura, confiabilidade, infraestrutura cloud e entrega em sistemas reais.",
     },
     socialLabels: {
       linkedin: "LinkedIn",
@@ -446,11 +446,11 @@ export const content = {
     },
     hero: {
       name: profile.name,
-      title: "Backend Software Engineer",
+      title: "Software Engineer",
       positioning: "Arquitetura, Confiabilidade & Infraestrutura Cloud",
       headline: "Construo sistemas backend confiáveis para problemas reais de negócio.",
       subheadline:
-        "Backend Software Engineer focado em arquitetura, confiabilidade e infraestrutura cloud. Ajudo times a projetar, evoluir e estabilizar sistemas backend com manutenibilidade, performance e confiança operacional.",
+        "Software Engineer focado em arquitetura, confiabilidade e infraestrutura cloud. Ajudo times a projetar, evoluir e estabilizar sistemas backend com manutenibilidade, performance e confiança operacional.",
       ctas: {
         caseStudies: "Ver Estudos de Caso Técnicos",
         resume: "Baixar Currículo",
@@ -853,7 +853,7 @@ export const content = {
       },
     },
     footer: {
-      text: "Alexsander Moura - Backend Software Engineer",
+      text: "Alexsander Moura - Software Engineer",
     },
   },
 } as const;
