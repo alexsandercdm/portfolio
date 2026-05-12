@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #060807;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 72% 12%, rgba(155, 216, 176, 0.09), transparent 28rem),
+    radial-gradient(circle at 10% 8%, rgba(214, 180, 109, 0.07), transparent 26rem),
+    #060807;
+  color: #dce5dd;
+}
+
+a {
+  transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+
+::selection {
+  background: rgba(155, 216, 176, 0.26);
+  color: #f8fff9;
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28;
+  }
+}
+
+.technical-grid {
+  background-image:
+    linear-gradient(rgba(220, 229, 221, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(220, 229, 221, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 88%);
+}
