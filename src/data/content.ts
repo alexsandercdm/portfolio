@@ -11,7 +11,7 @@ export const content = {
   en: {
     profile,
     seo: {
-      title: "Alexsander Moura | Backend Software Engineer",
+      title: "Alexsander Moura | Software Engineer",
       description:
         "Alexsander Moura is a backend software engineer focused on architecture, reliability, cloud infrastructure and real-world delivery.",
     },
